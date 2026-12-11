@@ -98,8 +98,8 @@ tar -xzf Modelab-*.tar.gz
 
 ## 만든 사람
 
-**최호진** · [포트폴리오](https://gansaw.github.io/website) · [GitHub](https://github.com/Gansaw)
+**최호진** · 
 
-> 일부 기능은 AI의 도움을 받아 제작되었으며, 아이디어와 설계, 그리고 이후 업데이트는 개발자가 직접 수행합니다.
+> UI 등 일부 기능은 AI의 도움을 받아 제작되었으며, 아이디어와 설계, 그리고 이후 업데이트는 개발자가 직접 수행합니다.
 
 기술 스택: Python · PySide6 (Qt) · PyTorch · scikit-learn · pandas · NumPy · PyInstaller
