@@ -95,7 +95,7 @@ tar -xzf Modelab-*.tar.gz
 - 저장한 모델(`.aimodel`)과 에이전트(`.aiagent`) 파일은 신뢰할 수 있는 파일만 여세요. 열 때 코드를 실행할 수 있는 형식입니다.
 - 모든 다운로드 파일은 GitHub Actions에서 빌드한 뒤, 실행 파일 안에서 학습·저장·화면까지 자체 점검을 통과한 것만 올립니다.
 - 소스 코드는 현재 공개하지 않습니다.
+- 기술 스택: Python · PySide6 (Qt) · PyTorch · scikit-learn · pandas · NumPy · PyInstaller
+
 
 > UI 등 일부 기능은 AI의 도움을 받아 제작되었으며, 아이디어와 설계, 그리고 이후 업데이트는 개발자가 직접 수행합니다.
-
-기술 스택: Python · PySide6 (Qt) · PyTorch · scikit-learn · pandas · NumPy · PyInstaller
